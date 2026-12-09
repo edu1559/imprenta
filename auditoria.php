@@ -321,6 +321,9 @@ function describirModificacion($m, $medios = []) {
         case 'cheque/editar':
             $d += ['icono' => 'bi-pencil-square text-warning', 'texto' => "Cheque #{$m['idEntidad']} corregido: " . $despues];
             break;
+        case 'contacto/unir':
+            $d += ['icono' => 'bi-intersect text-primary', 'texto' => 'Contactos unidos: ' . $despues];
+            break;
         default:
             $d += ['icono' => 'bi-dot', 'texto' => $m['entidad'] . ' ' . $m['accion'] . ($antes !== null ? ": $antes" : '') . ($despues !== null ? " → $despues" : '')];
     }

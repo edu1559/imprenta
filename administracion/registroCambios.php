@@ -24,6 +24,7 @@ $grupos = [
     'web'         => ['Pedidos web', "m.accion IN ('aprobarWeb', 'rechazarWeb')"],
     'caja'        => ['Cierres de caja, movimientos y cotización', "m.entidad IN ('cierre', 'movimiento', 'dolar')"],
     'cheques'     => ['Cheques', "m.entidad = 'cheque' OR m.accion = 'rechazoCheque'"],
+    'contactos'   => ['Contactos unidos', "m.entidad = 'contacto' AND m.accion = 'unir'"],
     'limpieza'    => ['Limpieza de datos', $esLimpieza],
 ];
 $condTodos = "NOT (m.entidad = 'cierre' AND m.accion IN ('cierreParcial', 'cierreTotal')) AND NOT $esLimpieza";
