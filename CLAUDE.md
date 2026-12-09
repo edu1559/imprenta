@@ -27,7 +27,7 @@ Aplicación web de gestión para una imprenta: productos y precios, clientes, pe
 
 ## Estructura del proyecto
 - `administracion/` — gestión de productos y precios
-- `contactos/` — clientes, usuarios, perfiles y permisos
+- `contactos/` — clientes, usuarios, perfiles y permisos. Incluye **Unir contactos** (`unirContactos.php` + `ajaxUnirContactos.php`, desde el 09/12/2026, solo administradores): une un contacto repetido al que queda; el que se une se guarda en `contactosFusionados` y se borra, y la unión queda en `modificaciones` (`contacto/unir`). **Si una tabla nueva guarda un id de contacto, sumarla a `REFERENCIAS_CONTACTO`** en `ajaxUnirContactos.php`, o sus filas quedarían apuntando a un contacto borrado.
 - `pedidos/` — órdenes de trabajo, PDFs de órdenes
 - `finanzas/` — caja, medios de pago, cierres, indicadores
 - `insumos/` — papeles/materiales
